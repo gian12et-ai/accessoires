@@ -1,0 +1,22 @@
+{
+  "version": "1.9.1",
+  "notes": "Auto-Update, runder Rechner, Kill-Effekte, Item-Aussehen, Item-Sperre",
+  "files": {
+    "1.21.11": {
+      "url": "files/Accessoires-MC1.21.11.jar",
+      "sha256": "8cdbd1b00eddb0ce97e04d954bdb9d10e094b331421dcac1848c110d61af3478"
+    },
+    "26.1.2": {
+      "url": "files/Accessoires-MC26.1.2.jar",
+      "sha256": "c90ccd0434088d68dfbdcaf16161c21bcdecb39d277fdb08c85b45b8ebeb96cd"
+    },
+    "26.2": {
+      "url": "files/Accessoires-MC26.2.jar",
+      "sha256": "82ff3f128b2e8bc477ca8766017590f024cafdb16dc75ea14d833a19c749783a"
+    },
+    "26.3": {
+      "url": "files/Accessoires-MC26.3.jar",
+      "sha256": "23c569b4d4e2cdcb2eda047f1f77d4a673d9a0cdc34a17a9a56d717e91c89b2d"
+    }
+  }
+}
