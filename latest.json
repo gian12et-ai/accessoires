@@ -1,22 +1,22 @@
 {
-  "version": "1.9.2",
-  "notes": "Weniger Lag auf vollen Servern, Kill-Effekte auch bei Kristall-/Anker-Kills (bis 20 s nach dem letzten Treffer)",
+  "version": "1.9.3",
+  "notes": "Kill-Effekte funktionieren jetzt auch auf Duell-Servern (Chat-Erkennung) + 9 neue Effekte: Meteor, Schwarzes Loch, Tornado, Anime-Schnitt, Siegerkrone, Wither, Eis, Lava, Regenbogen",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "ff229926117e0db0c34d83b06278842a2feb0a141812acbbee943d0e0e006642"
+      "sha256": "fb6807d7a68d4554ec3ee96da763a39f69bacfc31000290a4a4e8b9df645c88d"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "2c679cdf444f3fc55edea1b90ea23892ee9996bd12cd1280ea9c9697ab39cbe3"
+      "sha256": "4872d97db2ba630e42efd0a778c326790aab46388364ecf650c0fb15e98b9b07"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "e3b164300915a450088c518e62f7a757efac84e9c584c4e3198b0aaf839457fb"
+      "sha256": "c4c941926bd0092a48c64ffe08abd2fd7202e41bae54da337fa85367a3146898"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "29da046961ae4d2915dbf042e2e24436f69002d8852829c8b3f9883fb689959d"
+      "sha256": "64f610e7b37fc12f1f59e0a078e6d90b761fe2361e2b8b640ec7844d022c7a41"
     }
   }
 }
