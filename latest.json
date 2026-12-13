@@ -1,22 +1,22 @@
 {
-  "version": "1.9.3",
-  "notes": "Kill-Effekte funktionieren jetzt auch auf Duell-Servern (Chat-Erkennung) + 9 neue Effekte: Meteor, Schwarzes Loch, Tornado, Anime-Schnitt, Siegerkrone, Wither, Eis, Lava, Regenbogen",
+  "version": "1.9.4",
+  "notes": "Bunte Namen jetzt auch im Chat und auf Schildern – deiner und die von anderen Mod-Spielern (mit Farben & Effekten)",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "fb6807d7a68d4554ec3ee96da763a39f69bacfc31000290a4a4e8b9df645c88d"
+      "sha256": "7ab0ed064810071f684c567c69ac8ce536c6a72c1c072f782b2224ed8df63226"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "4872d97db2ba630e42efd0a778c326790aab46388364ecf650c0fb15e98b9b07"
+      "sha256": "463dbdab68840e2f0ae60c5790abd5ed57de47abe7a2f39838ce9b2dd201eb4f"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "c4c941926bd0092a48c64ffe08abd2fd7202e41bae54da337fa85367a3146898"
+      "sha256": "f1bad578e20c7d168c1e62aef83442ca9bbd1fc429a689b43953f45ee73b64e4"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "64f610e7b37fc12f1f59e0a078e6d90b761fe2361e2b8b640ec7844d022c7a41"
+      "sha256": "affd549c61a4b7865afbe4e84412bb96612b47ee393d5dada6ea1ed7f8bfce81"
     }
   }
 }
