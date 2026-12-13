@@ -1,22 +1,22 @@
 {
-  "version": "1.9.5",
-  "notes": "Bunte Namen im Chat & auf Schildern repariert – jetzt auch mit Bewegung (Welle, Hüpfen …)",
+  "version": "1.9.6",
+  "notes": "Bunte Namen im Chat & auf Schildern jetzt animiert – mit Effekten und Bewegung wie über dem Kopf",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "fe97943429fc8c0f603c33a50d24b581891df442b2ea840de9a22e5f8419dd44"
+      "sha256": "fec9b513f2a7227759a49030ca65c742cd86d21691e22d4afa8539710dc3df75"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "9cab815c98a7c447c9493ca88fa97d25f972bc519edfcb7fd607a9a758fb42d4"
+      "sha256": "9fae3746d66a87f94b825e1b673c8ddc4f04f5193474890538e5cec90a574f04"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "e89c1e51c15185641f5ac6848ba393a264d956f6bfa969bec4cdda0eda1f5eea"
+      "sha256": "af6adef7ca08b3c0219e8c8e0039b2ddea6480d7f0045f3ae937d5bcd5d53138"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "3a181c7d59433dd249ab600513c3593b32b1e16edb1f3c838480dc6dbff81df1"
+      "sha256": "a0235c0a74f5f518d8b22dfa63052ea4eb9a7c05e14098d032712c68e7fef961"
     }
   }
 }
