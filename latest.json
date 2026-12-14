@@ -1,22 +1,22 @@
 {
-  "version": "1.14.0",
-  "notes": "Stabiler & flüssiger: Crash-Schutz für alle Teile der Mod, neuer FPS-Boost-Schalter im Menü, Nachrichten-Hinweise oben rechts im Mod-Chat.",
+  "version": "1.15.0",
+  "notes": "Neu: Chat-Emotes wie 7TV/BTTV – viele animiert! Im normalen Chat und im Mod-Chat auf ☺ klicken oder :name tippen. Andere mit der Mod sehen die Bilder, alle anderen den Namen.",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "acdf71f7f7de3975c76d296833b8bad02940635fb772b568d5f15c0361885146"
+      "sha256": "9b5242a2f000fa5a74c6d2c282f856663ad731ee5986d3ad4f5ea42bd57c01cf"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "dc508678e09b6644ffb9b4593d11a9ac4d8aea04f4879a5b86bf9abd147b23c4"
+      "sha256": "24041e76cffb9211b43bc2b8a8335690d1aede094f8f6c6255bcbc0f8c1f0909"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "11caadd6fb27375418e3e08d4844ab9a740c4abe086ed9cfe43618dad1cfe36c"
+      "sha256": "568a44d7c0c3c6ad39af4be64ed45f8978d7273e4d7793103c8e5ff8e9c870f0"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "2f6e989934e6e4ea374f03ddc3ef7377b0c491bd833d99b22d3bda3c73f0974e"
+      "sha256": "3e1238b3eb9aede85ecbbe2d665c8cf749987b8e94b44d64176de18a98c2ac1b"
     }
   }
 }
