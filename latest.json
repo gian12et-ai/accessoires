@@ -1,22 +1,22 @@
 {
-  "version": "1.10.1",
-  "notes": "Totem-Pop-Charms haben jetzt genau die Haltung, die der Spieler beim Pop hatte (Arme, Beine, Kopf, Schleichen).",
+  "version": "1.11.0",
+  "notes": "Neu: Mod-Chat (Taste O) – alle Mod-Spieler mit 'zuletzt online', Privat-Chats, Chat für alle, eigene Gruppen, Anrufe mit Klingelton und Nicht-stören. Totem-Pop-Charms heißen jetzt Totem Pop Chams.",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "6265c0f2f5011d2e1dd59c704be34354470799f7d83a2968b98a1fe5d7b2592e"
+      "sha256": "c4032269e06820dbd00b8fcab030432254416d9c8df324a37e18c5bc5de4f671"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "586f0830eb14f89f45c1b60bfa48b1bfd2730f127abae643d01e05b49d051bb5"
+      "sha256": "914e9ba45e597d2cf741ddc0e3e2103af60b0aeb063f3fd7d63e52e25cf9c591"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "6ad838f40881b04d28250d4c5f184a498ad6ccf2358110041a34142af71c685d"
+      "sha256": "019838d965be06ccc127336a03d23f8ce7240886bb233e22f80dc1821303a3b0"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "800846cea08e6cc0c3e94a0ac76390aef3e1d609a16fa08cd259b2210fdc1b24"
+      "sha256": "7d7b018b13946662c49823bfa5448108f52aa5653236d6d3476fab8a8a65aa04"
     }
   }
 }
