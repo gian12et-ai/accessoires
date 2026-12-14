@@ -1,22 +1,22 @@
 {
-  "version": "1.17.2",
-  "notes": "Liedtext: bei 2–3 Zeilen erscheinen jetzt auch die nächsten Zeilen (in der Welt und im Blickfeld). Neuer Text-Ort „Im Blickfeld“: jede Zeile taucht an einer anderen Stelle auf dem Bildschirm auf. Musik-Box in „Klein“: nichts überlappt mehr.",
+  "version": "1.17.4",
+  "notes": "Musik-Menü mit zwei Reitern (Musik-Box / Liedtext): Liedtext hat eigene Größe (50–300%), Farbe (auch Regenbogen), Leucht-Rand, Plopp, Abstand. Musik-Box kann ganz aus – dann nur der Liedtext.",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "9a8088ee08a7d9da71ff2a48af0dc32c1f6838d6bdb8e09db77ffcca228bb544"
+      "sha256": "58107dad535ed731c7153db6cef12eefd6c55e0ce712841d201a860ebd1539db"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "0baf1ead7edc3b5d4dd0e592b4048174ad98c2f7b08a1481b729b92ab6352bc8"
+      "sha256": "71b2ab7e82857d86935293e5b32fd75971eec1c8d6d2ef4649d422afe7de09a8"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "787093009b27ba8ff861c654a5f92bb9118c1db40709f8989e70e174104995bb"
+      "sha256": "f54235f5fa3ed143039454b0e14bcf3acaa327a29ff989eb0cefc97cb74e792b"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "5d15742dbd87d39305719196b6d5684076f6e0a36bfaa4f3b26a2d1b33619848"
+      "sha256": "3a43ce2add7b5ba6f63b5018d71a95f32b3037dbc9f67bd4d5823daeca8d2f6f"
     }
   }
 }
