@@ -1,22 +1,22 @@
 {
-  "version": "1.13.1",
-  "notes": "Flüssiger: automatischer Sparmodus bei wenig FPS (weniger Partikel, weniger Spieler-Effekte), Schilder & Chat brauchen viel weniger Leistung. Anrufe ohne Aussetzer (Puffer, längere Sprechpausen, größere Pakete). Pro Spieler nur noch EIN Chat – Anrufe laufen im Privat-Chat.",
+  "version": "1.14.0",
+  "notes": "Stabiler & flüssiger: Crash-Schutz für alle Teile der Mod, neuer FPS-Boost-Schalter im Menü, Nachrichten-Hinweise oben rechts im Mod-Chat.",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "263dc3a6004f96d095d876f5191525f728157633654f188a84c7b9dfd48338dc"
+      "sha256": "acdf71f7f7de3975c76d296833b8bad02940635fb772b568d5f15c0361885146"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "f4f0edd7c2ce7f64fd3b77e67add2c7334ca8418f16a822a6865a823c343b369"
+      "sha256": "dc508678e09b6644ffb9b4593d11a9ac4d8aea04f4879a5b86bf9abd147b23c4"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "d0a001f84906dd5b1561da158f7f633be57b6f9f5ab5f3f398fe445fb96cdb52"
+      "sha256": "11caadd6fb27375418e3e08d4844ab9a740c4abe086ed9cfe43618dad1cfe36c"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "9d6fa1d2c5975e82696f97fb5c5dab94f141d43b28f3508bfdd767b8a2f9bce0"
+      "sha256": "2f6e989934e6e4ea374f03ddc3ef7377b0c491bd833d99b22d3bda3c73f0974e"
     }
   }
 }
