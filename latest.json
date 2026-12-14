@@ -1,22 +1,22 @@
 {
-  "version": "1.13.0",
-  "notes": "Neu: Sprach-Anrufe! Im Mod-Chat anrufen und wirklich miteinander reden (verschlüsselt). M = Mikro stumm, 🎙/📵 = beitreten/auflegen, Anzeige wer gerade spricht.",
+  "version": "1.13.1",
+  "notes": "Flüssiger: automatischer Sparmodus bei wenig FPS (weniger Partikel, weniger Spieler-Effekte), Schilder & Chat brauchen viel weniger Leistung. Anrufe ohne Aussetzer (Puffer, längere Sprechpausen, größere Pakete). Pro Spieler nur noch EIN Chat – Anrufe laufen im Privat-Chat.",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "f41e273a151e544892643259520c15de959e705981c575c0877ba664e5e89e24"
+      "sha256": "263dc3a6004f96d095d876f5191525f728157633654f188a84c7b9dfd48338dc"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "ff0ad0e36e21d1b170d3b348d24347a4eccfd373a7086b912506d976ddb3c839"
+      "sha256": "f4f0edd7c2ce7f64fd3b77e67add2c7334ca8418f16a822a6865a823c343b369"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "9d7b674430eaa62684f55fc8e14204c5dee799b42f3337e6339aea55f223d5c4"
+      "sha256": "d0a001f84906dd5b1561da158f7f633be57b6f9f5ab5f3f398fe445fb96cdb52"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "156f1c2d103162cf61c4f2e64e665c0279da092ddb18df9b637d4a1fe2be707e"
+      "sha256": "9d6fa1d2c5975e82696f97fb5c5dab94f141d43b28f3508bfdd767b8a2f9bce0"
     }
   }
 }
