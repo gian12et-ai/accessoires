@@ -1,22 +1,22 @@
 {
-  "version": "1.11.2",
-  "notes": "Mod-Chat: Die Spieler-Liste zeigt nur noch Spieler mit der Mod – mit online/offline und wie lange schon offline.",
+  "version": "1.11.3",
+  "notes": "Mod-Chat: Online-Zahl im Menü und Spieler-Liste zählen jetzt gleich – auch Spieler mit älterer Mod-Version werden angezeigt. Klick auf 'x online' öffnet die Liste.",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "cef52a66f76db0275195e8bd552dd94c69d36fde53acff77cec2c40dd80d9a22"
+      "sha256": "78f592f54ef5cc0388844651ffd99e35c2ea46fc97a9e428018c5f2281358556"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "167f093df3d91365858a854c3b379a430a84b2952edcdfb58db9b3044737408d"
+      "sha256": "b7bcbe52a9a6ec74dc36c2f04d0868a9c0be2150f05ffb361753a276f65793f2"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "bb80464d833013839763f4ae14b1d225e92f04a93634b0e04378a4e1299cd08b"
+      "sha256": "63383a9096208a355050290058fb1ff08bcab279bf575a837b8490e77b4e2e03"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "ae532e79dee75dc1d956f8b690ea5b63d4b9159cdbabd2e00e7f6bf1030ec1dc"
+      "sha256": "406b267d8c9b4e16ea6ac193ce94fe7899cbc1557eb2a3d50fd681e637fefc99"
     }
   }
 }
