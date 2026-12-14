@@ -1,22 +1,22 @@
 {
-  "version": "1.15.0",
-  "notes": "Neu: Chat-Emotes wie 7TV/BTTV – viele animiert! Im normalen Chat und im Mod-Chat auf ☺ klicken oder :name tippen. Andere mit der Mod sehen die Bilder, alle anderen den Namen.",
+  "version": "1.16.0",
+  "notes": "Neu: Musik im Spiel (Spotify, YouTube & Co.) mit Cover und Liedtext zum Mitsingen, frei verschiebbar (K → Musik & Liedtext). Mod-Chat: Screenshots schicken 🖼, Position teilen 📍, sehen was Freunde hören 🎵, Hinweis wenn Freunde online kommen.",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "9b5242a2f000fa5a74c6d2c282f856663ad731ee5986d3ad4f5ea42bd57c01cf"
+      "sha256": "0d055566023f74ed7569d77be76c60ae7d224f18f52832a1c4b11696184509aa"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "24041e76cffb9211b43bc2b8a8335690d1aede094f8f6c6255bcbc0f8c1f0909"
+      "sha256": "20aa532d52fc6d2a6dcd6edb534303dbf82da8fadba7e1587c1fe8e6d81d82b6"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "568a44d7c0c3c6ad39af4be64ed45f8978d7273e4d7793103c8e5ff8e9c870f0"
+      "sha256": "da070238d56fc36fd47feb4bbb58f366f9b05769e1c530f6f2b6fe9c7cec28ca"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "3e1238b3eb9aede85ecbbe2d665c8cf749987b8e94b44d64176de18a98c2ac1b"
+      "sha256": "6f33039d4558c14eb62093a33b8be927d2ec07de19c69e60836f50d2c996f9be"
     }
   }
 }
