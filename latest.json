@@ -1,22 +1,22 @@
 {
-  "version": "1.11.0",
-  "notes": "Neu: Mod-Chat (Taste O) – alle Mod-Spieler mit 'zuletzt online', Privat-Chats, Chat für alle, eigene Gruppen, Anrufe mit Klingelton und Nicht-stören. Totem-Pop-Charms heißen jetzt Totem Pop Chams.",
+  "version": "1.11.1",
+  "notes": "Mod-Chat: Die Spieler-Liste zeigt jetzt ALLE, die schon mal auf HugoSMP waren – mit online/offline und wie lange schon offline, plus Suche.",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "c4032269e06820dbd00b8fcab030432254416d9c8df324a37e18c5bc5de4f671"
+      "sha256": "b5c8014074e9eec1438b9ea881194abedb66fa74f178bce29ca7785ba0766fbe"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "914e9ba45e597d2cf741ddc0e3e2103af60b0aeb063f3fd7d63e52e25cf9c591"
+      "sha256": "5c1baa69529c55dc9da02355c80d101321447478ec2c67d42ff03aca722e533f"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "019838d965be06ccc127336a03d23f8ce7240886bb233e22f80dc1821303a3b0"
+      "sha256": "d38b5cd1e630f1d5d268cc1d2b4bdb3898d2c6e8ec7ba211a4654610fd4b1fe0"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "7d7b018b13946662c49823bfa5448108f52aa5653236d6d3476fab8a8a65aa04"
+      "sha256": "51bf3ec8afc8534235f0a3b65639787b5a4329f1ce75f0943439e2b6410b0036"
     }
   }
 }
