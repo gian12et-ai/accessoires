@@ -1,22 +1,22 @@
 {
-  "version": "1.10.0",
-  "notes": "Neu: Totem-Pop-Charms – wenn ein Spieler poppt, erscheint ein leuchtender Umriss von ihm (Farbe, Dichte, Dauer & Bewegung einstellbar, mit Testen-Knopf). Menü: K → Totem-Pop-Charms",
+  "version": "1.10.1",
+  "notes": "Totem-Pop-Charms haben jetzt genau die Haltung, die der Spieler beim Pop hatte (Arme, Beine, Kopf, Schleichen).",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "539ae92663d2a758aad313ad9a8d7b66543b281e335d86d3ad5f5c9ca34449c4"
+      "sha256": "6265c0f2f5011d2e1dd59c704be34354470799f7d83a2968b98a1fe5d7b2592e"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "1d6b353e3b4ec0ee0a6530971492668199c42c9cc3e7325726f23d49d6b4b592"
+      "sha256": "586f0830eb14f89f45c1b60bfa48b1bfd2730f127abae643d01e05b49d051bb5"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "eef8eb855f3fde15d9445f3146efb7fa1339e5120ed168e8e008005d8da8b138"
+      "sha256": "6ad838f40881b04d28250d4c5f184a498ad6ccf2358110041a34142af71c685d"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "4ca70888221ede3c46ea503433c103e80a12b4f45d5f928cd436f84be7a608f8"
+      "sha256": "800846cea08e6cc0c3e94a0ac76390aef3e1d609a16fa08cd259b2210fdc1b24"
     }
   }
 }
