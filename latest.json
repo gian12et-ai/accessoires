@@ -1,22 +1,22 @@
 {
-  "version": "1.17.0",
-  "notes": "Musik-Anzeige jetzt auch in der Welt: schwebt vor dir, liegt am Boden, über dem Kopf oder als festes Hologramm, mit Karaoke-Liedtext, tanzendem Equalizer und Noten-Partikeln (K → Musik → Ort). Mod-Chat: eigene Nachrichten für alle löschen 🗑, in Gruppen Avatar + eigene Farbe pro Person.",
+  "version": "1.17.1",
+  "notes": "Fix: Musik-Box auf dem Bildschirm war bei manchen unsichtbar. Musik-Box (Cover, Titel, Fortschritt) ist jetzt immer da. Liedtext in der Welt: jede Zeile taucht an einer anderen Stelle auf, die du sehen kannst, mit Leucht-Rand und Plopp-Animation (K → Musik → Text-Ort).",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "7cbdd1f0b36d788824899cc54916e5f02d341cd3a88f6d179381a42da588f536"
+      "sha256": "9f448d451f9e0ef8d0442ca767e3d39c0f9d6b13d819636ac5c8050126a07d0d"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "17e92d9e1c1db3e1938cf1a136b53509745982b1eb8060e54abc354e3653bb1f"
+      "sha256": "54124a2ebc5f28ecd9fb2a32cdf5ff508a27577418dd1e12e9774540916cc1cf"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "03a8c5244385f60b8d473359b65657df164e5432a5b9fac50246cfb6bd33e5bf"
+      "sha256": "d52461b29ceea1a312d07c66db8325951add407e7ea2de554ffa9df9c8b186f8"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "1d3f42099354efc9aa3661ed62fdc18546d74ec5bf09cb620fd039eab7b2cf9d"
+      "sha256": "2e9ef62604e1d384e2bf7bc22944138850704a77ebd59d5ddadd822db3df32c3"
     }
   }
 }
