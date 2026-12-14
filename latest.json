@@ -1,22 +1,22 @@
 {
-  "version": "1.11.3",
-  "notes": "Mod-Chat: Online-Zahl im Menü und Spieler-Liste zählen jetzt gleich – auch Spieler mit älterer Mod-Version werden angezeigt. Klick auf 'x online' öffnet die Liste.",
+  "version": "1.12.0",
+  "notes": "Neu: Emotes stapeln – im Emote-Rad (Taste B) mit Rechtsklick ein zweites Emote dazunehmen, z. B. Sitzen + Winken oder Besen + Jubeln.",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "78f592f54ef5cc0388844651ffd99e35c2ea46fc97a9e428018c5f2281358556"
+      "sha256": "44235df16eaef7f9cd8454935317bf74b8f83896267e8719ef3595dd11af9d7a"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "b7bcbe52a9a6ec74dc36c2f04d0868a9c0be2150f05ffb361753a276f65793f2"
+      "sha256": "2af6e41e122e1eb533039a818aa021dad8911ad92eaf16f53664836caeb71e90"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "63383a9096208a355050290058fb1ff08bcab279bf575a837b8490e77b4e2e03"
+      "sha256": "e90f27913cf309120369530cbef480aeb8c0412132f4219b912d804d23a5d743"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "406b267d8c9b4e16ea6ac193ce94fe7899cbc1557eb2a3d50fd681e637fefc99"
+      "sha256": "714f60323e26ba2fa4775d85e3e10feb9aea54a8939fa9006e532d3e1b518b8c"
     }
   }
 }
