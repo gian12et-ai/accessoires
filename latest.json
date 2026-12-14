@@ -1,22 +1,22 @@
 {
-  "version": "1.16.0",
-  "notes": "Neu: Musik im Spiel (Spotify, YouTube & Co.) mit Cover und Liedtext zum Mitsingen, frei verschiebbar (K → Musik & Liedtext). Mod-Chat: Screenshots schicken 🖼, Position teilen 📍, sehen was Freunde hören 🎵, Hinweis wenn Freunde online kommen.",
+  "version": "1.17.0",
+  "notes": "Musik-Anzeige jetzt auch in der Welt: schwebt vor dir, liegt am Boden, über dem Kopf oder als festes Hologramm, mit Karaoke-Liedtext, tanzendem Equalizer und Noten-Partikeln (K → Musik → Ort). Mod-Chat: eigene Nachrichten für alle löschen 🗑, in Gruppen Avatar + eigene Farbe pro Person.",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "0d055566023f74ed7569d77be76c60ae7d224f18f52832a1c4b11696184509aa"
+      "sha256": "7cbdd1f0b36d788824899cc54916e5f02d341cd3a88f6d179381a42da588f536"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "20aa532d52fc6d2a6dcd6edb534303dbf82da8fadba7e1587c1fe8e6d81d82b6"
+      "sha256": "17e92d9e1c1db3e1938cf1a136b53509745982b1eb8060e54abc354e3653bb1f"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "da070238d56fc36fd47feb4bbb58f366f9b05769e1c530f6f2b6fe9c7cec28ca"
+      "sha256": "03a8c5244385f60b8d473359b65657df164e5432a5b9fac50246cfb6bd33e5bf"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "6f33039d4558c14eb62093a33b8be927d2ec07de19c69e60836f50d2c996f9be"
+      "sha256": "1d3f42099354efc9aa3661ed62fdc18546d74ec5bf09cb620fd039eab7b2cf9d"
     }
   }
 }
