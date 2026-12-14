@@ -1,22 +1,22 @@
 {
-  "version": "1.11.1",
-  "notes": "Mod-Chat: Die Spieler-Liste zeigt jetzt ALLE, die schon mal auf HugoSMP waren – mit online/offline und wie lange schon offline, plus Suche.",
+  "version": "1.11.2",
+  "notes": "Mod-Chat: Die Spieler-Liste zeigt nur noch Spieler mit der Mod – mit online/offline und wie lange schon offline.",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "b5c8014074e9eec1438b9ea881194abedb66fa74f178bce29ca7785ba0766fbe"
+      "sha256": "cef52a66f76db0275195e8bd552dd94c69d36fde53acff77cec2c40dd80d9a22"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "5c1baa69529c55dc9da02355c80d101321447478ec2c67d42ff03aca722e533f"
+      "sha256": "167f093df3d91365858a854c3b379a430a84b2952edcdfb58db9b3044737408d"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "d38b5cd1e630f1d5d268cc1d2b4bdb3898d2c6e8ec7ba211a4654610fd4b1fe0"
+      "sha256": "bb80464d833013839763f4ae14b1d225e92f04a93634b0e04378a4e1299cd08b"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "51bf3ec8afc8534235f0a3b65639787b5a4329f1ce75f0943439e2b6410b0036"
+      "sha256": "ae532e79dee75dc1d956f8b690ea5b63d4b9159cdbabd2e00e7f6bf1030ec1dc"
     }
   }
 }
