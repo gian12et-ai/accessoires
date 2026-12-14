@@ -1,22 +1,22 @@
 {
-  "version": "1.12.0",
-  "notes": "Neu: Emotes stapeln – im Emote-Rad (Taste B) mit Rechtsklick ein zweites Emote dazunehmen, z. B. Sitzen + Winken oder Besen + Jubeln.",
+  "version": "1.13.0",
+  "notes": "Neu: Sprach-Anrufe! Im Mod-Chat anrufen und wirklich miteinander reden (verschlüsselt). M = Mikro stumm, 🎙/📵 = beitreten/auflegen, Anzeige wer gerade spricht.",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "44235df16eaef7f9cd8454935317bf74b8f83896267e8719ef3595dd11af9d7a"
+      "sha256": "f41e273a151e544892643259520c15de959e705981c575c0877ba664e5e89e24"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "2af6e41e122e1eb533039a818aa021dad8911ad92eaf16f53664836caeb71e90"
+      "sha256": "ff0ad0e36e21d1b170d3b348d24347a4eccfd373a7086b912506d976ddb3c839"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "e90f27913cf309120369530cbef480aeb8c0412132f4219b912d804d23a5d743"
+      "sha256": "9d7b674430eaa62684f55fc8e14204c5dee799b42f3337e6339aea55f223d5c4"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "714f60323e26ba2fa4775d85e3e10feb9aea54a8939fa9006e532d3e1b518b8c"
+      "sha256": "156f1c2d103162cf61c4f2e64e665c0279da092ddb18df9b637d4a1fe2be707e"
     }
   }
 }
