@@ -1,22 +1,22 @@
 {
-  "version": "1.9.8",
-  "notes": "Bunte Namen auf Schildern bleiben jetzt dauerhaft animiert (auch mit NoRisk-Client)",
+  "version": "1.9.9",
+  "notes": "Bunte Namen jetzt schon beim Schreiben auf Schildern",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "34df4898f62d5ac18199e568208772db9a8713e4fe9afd07809f397cfd1767f5"
+      "sha256": "4a3fbf564424de6ffe760d349cfb25c8b5882d759fa39477f7b4466b27bed8cc"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "254864776a9bdc10785d71f6eee5794073569794334983acd52d651d6aa85164"
+      "sha256": "e295c80db1e8fcf7a81a0a66c55ef4e356ce8905e42199b9414b26b90b089032"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "73e8f7e67d2dbc54dd5b22d034b39fa4259e13848fc749b0818597c1626d56ab"
+      "sha256": "d894e523f611db00aa44e1adf78fac395d32d79a46392b6bfba011ba6f65ca89"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "ce6c852fc47336bc50d295511cb7d88f6c21f057af24c79da052d3dd2b06c6b9"
+      "sha256": "9671453e039e25a88590d1d318614e5f777b0a1d0e4ac20fe436b65ef562d8da"
     }
   }
 }
