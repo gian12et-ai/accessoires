@@ -1,22 +1,22 @@
 {
-  "version": "1.9.9",
-  "notes": "Bunte Namen jetzt schon beim Schreiben auf Schildern",
+  "version": "1.10.0",
+  "notes": "Neu: Totem-Pop-Charms – wenn ein Spieler poppt, erscheint ein leuchtender Umriss von ihm (Farbe, Dichte, Dauer & Bewegung einstellbar, mit Testen-Knopf). Menü: K → Totem-Pop-Charms",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "4a3fbf564424de6ffe760d349cfb25c8b5882d759fa39477f7b4466b27bed8cc"
+      "sha256": "539ae92663d2a758aad313ad9a8d7b66543b281e335d86d3ad5f5c9ca34449c4"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "e295c80db1e8fcf7a81a0a66c55ef4e356ce8905e42199b9414b26b90b089032"
+      "sha256": "1d6b353e3b4ec0ee0a6530971492668199c42c9cc3e7325726f23d49d6b4b592"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "d894e523f611db00aa44e1adf78fac395d32d79a46392b6bfba011ba6f65ca89"
+      "sha256": "eef8eb855f3fde15d9445f3146efb7fa1339e5120ed168e8e008005d8da8b138"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "9671453e039e25a88590d1d318614e5f777b0a1d0e4ac20fe436b65ef562d8da"
+      "sha256": "4ca70888221ede3c46ea503433c103e80a12b4f45d5f928cd436f84be7a608f8"
     }
   }
 }
