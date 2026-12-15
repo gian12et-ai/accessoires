@@ -1,22 +1,22 @@
 {
-  "version": "1.18.0",
-  "notes": "🎲 Neu: Brettspiele (K → Brettspiele): Schach, Mühle, Vier gewinnt, Reversi und Tic-Tac-Toe. Gegen den Computer (3 Stufen), online gegen Mod-Spieler (auch mit Einsatz, Verlierer zahlt per /pay) oder als 3D-Brett vor dir auf dem Boden, das alle Mod-Spieler auf dem Server sehen und per Rechtsklick mitspielen können.",
+  "version": "1.19.0",
+  "notes": "🎲 Brettspiele in echtem 3D: Schachfiguren, Steine, X/O und ein stehendes Vier-gewinnt-Gestell, Figuren gleiten/springen, Reversi-Steine drehen sich, Steine fallen hinein. Sieg: großes Banner mit Konfetti + Erfolgs-Sound, Feuerwerk & Totem-Partikel über dem Brett, Gewinnreihe leuchtet, besiegter König kippt um. Neu: Dame, Fünf gewinnt und Käsekästchen. Schach: geschlagene Figuren werden angezeigt.",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "ea3368d5d36b31e500b9d9a4a1603ed7e2702909d23a7c653633739dca35b70b"
+      "sha256": "9a6945bd5ab9e6d12b38566b4339cdf93320aeb25f3bc4856a0072cc59115088"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "7633d5a1651a2cbdda630d4aea79f18fca3eed3818201cbf446accc1930546c6"
+      "sha256": "960e90aeb6e46ac60cdaec05194904c7dfe6cd1ab0c3c0bc769f3d7b396ca6de"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "d11b4350d1f96d6cde14fe612525b2c2c1f71f5c15c642fb3dae1c4fa425fee9"
+      "sha256": "1d0eb1eabf208623ac67db9bd2e873070ea39064092c1652cbb03fe8f939c091"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "65f8227427ed3e555f3d2e0468e3ce6863c03468451767a8733ace499066998e"
+      "sha256": "a3530aa632d023509803a967b1954b660f43454309734a636b5df60c77159e96"
     }
   }
 }
