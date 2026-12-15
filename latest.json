@@ -1,22 +1,22 @@
 {
-  "version": "1.17.4",
-  "notes": "Musik-Menü mit zwei Reitern (Musik-Box / Liedtext): Liedtext hat eigene Größe (50–300%), Farbe (auch Regenbogen), Leucht-Rand, Plopp, Abstand. Musik-Box kann ganz aus – dann nur der Liedtext.",
+  "version": "1.18.0",
+  "notes": "🎲 Neu: Brettspiele (K → Brettspiele): Schach, Mühle, Vier gewinnt, Reversi und Tic-Tac-Toe. Gegen den Computer (3 Stufen), online gegen Mod-Spieler (auch mit Einsatz, Verlierer zahlt per /pay) oder als 3D-Brett vor dir auf dem Boden, das alle Mod-Spieler auf dem Server sehen und per Rechtsklick mitspielen können.",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "58107dad535ed731c7153db6cef12eefd6c55e0ce712841d201a860ebd1539db"
+      "sha256": "ea3368d5d36b31e500b9d9a4a1603ed7e2702909d23a7c653633739dca35b70b"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "71b2ab7e82857d86935293e5b32fd75971eec1c8d6d2ef4649d422afe7de09a8"
+      "sha256": "7633d5a1651a2cbdda630d4aea79f18fca3eed3818201cbf446accc1930546c6"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "f54235f5fa3ed143039454b0e14bcf3acaa327a29ff989eb0cefc97cb74e792b"
+      "sha256": "d11b4350d1f96d6cde14fe612525b2c2c1f71f5c15c642fb3dae1c4fa425fee9"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "3a43ce2add7b5ba6f63b5018d71a95f32b3037dbc9f67bd4d5823daeca8d2f6f"
+      "sha256": "65f8227427ed3e555f3d2e0468e3ce6863c03468451767a8733ace499066998e"
     }
   }
 }
