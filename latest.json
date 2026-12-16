@@ -1,22 +1,22 @@
 {
-  "version": "1.20.0",
-  "notes": "♞ Echte Holz-Schachfiguren in 3D (gedrechselt wie in echt: König mit Kreuz, Dame mit Zackenkrone, Läufer mit Schlitz, Springer als Pferdekopf, Turm mit Zinnen), runde 3D-Steine. Menü: neue, klar erkennbare Schachfiguren. 🏆 Bestenliste (nur Spiele gegen echte Spieler).",
+  "version": "1.21.0",
+  "notes": "🔗 Discord verknüpfen: gekaufte Mods & Packs direkt in Minecraft herunterladen • ⚔️ Brettspiel-Turniere mit Turnierbaum • 🃏 Neue Spiele: Uno, Poker & Schiffe versenken • 🎁 Exklusive Accessoires, die man nur gewinnen kann • 👗 Outfit-Schrank mit 9 Plätzen, Tasten & Freunde-Outfits anprobieren • 🎧 Musik zusammen hören",
   "files": {
     "1.21.11": {
       "url": "files/Accessoires-MC1.21.11.jar",
-      "sha256": "b551c162fbdbc9d5becf06b89213a996151f51b271b65efd7ba6656195a4b9e5"
+      "sha256": "37f99b25ad7b4c83195307c7cb49c7dbfd60236a6ec1513eaadc90b57ac97345"
     },
     "26.1.2": {
       "url": "files/Accessoires-MC26.1.2.jar",
-      "sha256": "27f3302dd319944726ce6f1224bd60330eeac9f8b15622bba65d9b74e96b4730"
+      "sha256": "7cc0a701bd9d62edb4d445b53d07c726c078be04fe841342e491ec5dcc54c276"
     },
     "26.2": {
       "url": "files/Accessoires-MC26.2.jar",
-      "sha256": "d77fa311838ec2029871b5afb14e88592392cdbd19b2440d0dc94c7b2ec2b128"
+      "sha256": "d5bf8c89606d93cd53c8146afb51d2bbe7e6f857fad87b00e52595c8728365cf"
     },
     "26.3": {
       "url": "files/Accessoires-MC26.3.jar",
-      "sha256": "1ae1c6b3c0026c0e2a60d28bd342d55aa283b6e54073dcfe8835099cc07cb16b"
+      "sha256": "c30a574bdbeb042e971fdae485ea764ed26af1143658f3ec9d41474862b2898b"
     }
   }
 }
